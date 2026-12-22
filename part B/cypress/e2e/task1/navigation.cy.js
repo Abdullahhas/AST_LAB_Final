@@ -21,4 +21,7 @@ describe('Task 1 - Navigation Tests (SauceDemo)', () => {
     cy.url().should('include', '/cart.html');
     cy.get('.title').should('be.visible').and('have.text', 'Your Cart');
   });
+
 });
+
+
